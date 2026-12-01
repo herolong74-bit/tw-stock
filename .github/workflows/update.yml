@@ -1,0 +1,68 @@
+name: 更新股市資料並發布網站
+
+on:
+  schedule:
+    - cron: "5 10 * * 1-5"    # 台灣時間 18:05（週一到週五）
+    - cron: "35 12 * * 1-5"   # 台灣時間 20:35 再跑一次，補抓較晚公布或失敗的資料
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "回補最近幾個交易日（第一次建議 200，平常留 0）"
+        required: false
+        default: "0"
+  push:
+    branches: [main]
+    paths: ["index.html", "manifest.json", "icon.svg"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: stock-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取證交所、櫃買中心資料
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python scripts/update.py --build-only
+          else
+            python scripts/update.py --backfill "${{ github.event.inputs.backfill || '0' }}"
+          fi
+
+      - name: 把每日資料存回儲存庫
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "資料沒有變動"
+          else
+            git commit -m "資料更新 $(TZ=Asia/Taipei date +%F)"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
