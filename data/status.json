@@ -1,0 +1,1142 @@
+{
+ "runAt": "2026-12-01 17:11",
+ "notes": [],
+ "errors": [
+  "2026-03-26 上櫃法人：抓取失敗：https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date=2026/03/26&response=json",
+  "2026-09-02 上櫃行情：抓取失敗：https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/09/02&response=json"
+ ],
+ "days": {
+  "2026-02-25": {
+   "twse": 1287,
+   "tpex": 978,
+   "inst_twse": 1276,
+   "inst_tpex": 890
+  },
+  "2026-02-26": {
+   "twse": 1285,
+   "tpex": 981,
+   "inst_twse": 1275,
+   "inst_tpex": 894
+  },
+  "2026-03-02": {
+   "twse": 1285,
+   "tpex": 974,
+   "inst_twse": 1274,
+   "inst_tpex": 899
+  },
+  "2026-03-03": {
+   "twse": 1285,
+   "tpex": 978,
+   "inst_twse": 1274,
+   "inst_tpex": 894
+  },
+  "2026-03-04": {
+   "twse": 1287,
+   "tpex": 972,
+   "inst_twse": 1276,
+   "inst_tpex": 879
+  },
+  "2026-03-05": {
+   "twse": 1285,
+   "tpex": 972,
+   "inst_twse": 1277,
+   "inst_tpex": 874
+  },
+  "2026-03-06": {
+   "twse": 1286,
+   "tpex": 968,
+   "inst_twse": 1278,
+   "inst_tpex": 872
+  },
+  "2026-03-09": {
+   "twse": 1286,
+   "tpex": 967,
+   "inst_twse": 1279,
+   "inst_tpex": 884
+  },
+  "2026-03-10": {
+   "twse": 1286,
+   "tpex": 973,
+   "inst_twse": 1275,
+   "inst_tpex": 889
+  },
+  "2026-03-11": {
+   "twse": 1285,
+   "tpex": 976,
+   "inst_twse": 1272,
+   "inst_tpex": 889
+  },
+  "2026-03-12": {
+   "twse": 1286,
+   "tpex": 969,
+   "inst_twse": 1276,
+   "inst_tpex": 884
+  },
+  "2026-03-13": {
+   "twse": 1285,
+   "tpex": 975,
+   "inst_twse": 1277,
+   "inst_tpex": 885
+  },
+  "2026-03-16": {
+   "twse": 1284,
+   "tpex": 975,
+   "inst_twse": 1281,
+   "inst_tpex": 895
+  },
+  "2026-03-17": {
+   "twse": 1285,
+   "tpex": 974,
+   "inst_twse": 1274,
+   "inst_tpex": 892
+  },
+  "2026-03-18": {
+   "twse": 1285,
+   "tpex": 976,
+   "inst_twse": 1273,
+   "inst_tpex": 882
+  },
+  "2026-03-19": {
+   "twse": 1284,
+   "tpex": 973,
+   "inst_twse": 1273,
+   "inst_tpex": 885
+  },
+  "2026-03-20": {
+   "twse": 1283,
+   "tpex": 971,
+   "inst_twse": 1270,
+   "inst_tpex": 880
+  },
+  "2026-03-23": {
+   "twse": 1287,
+   "tpex": 972,
+   "inst_twse": 1280,
+   "inst_tpex": 892
+  },
+  "2026-03-24": {
+   "twse": 1283,
+   "tpex": 971,
+   "inst_twse": 1265,
+   "inst_tpex": 881
+  },
+  "2026-03-25": {
+   "twse": 1286,
+   "tpex": 979,
+   "inst_twse": 1270,
+   "inst_tpex": 877
+  },
+  "2026-03-26": {
+   "twse": 1283,
+   "tpex": 970,
+   "inst_twse": 1263
+  },
+  "2026-03-27": {
+   "twse": 1283,
+   "tpex": 961,
+   "inst_twse": 1257,
+   "inst_tpex": 861
+  },
+  "2026-03-30": {
+   "twse": 1286,
+   "tpex": 967,
+   "inst_twse": 1275,
+   "inst_tpex": 886
+  },
+  "2026-03-31": {
+   "twse": 1286,
+   "tpex": 976,
+   "inst_twse": 1275,
+   "inst_tpex": 885
+  },
+  "2026-04-01": {
+   "twse": 1289,
+   "tpex": 981,
+   "inst_twse": 1281,
+   "inst_tpex": 878
+  },
+  "2026-04-02": {
+   "twse": 1289,
+   "tpex": 967,
+   "inst_twse": 1275,
+   "inst_tpex": 860
+  },
+  "2026-04-07": {
+   "twse": 1288,
+   "tpex": 973,
+   "inst_twse": 1268,
+   "inst_tpex": 879
+  },
+  "2026-04-08": {
+   "twse": 1290,
+   "tpex": 978,
+   "inst_twse": 1279,
+   "inst_tpex": 895
+  },
+  "2026-04-09": {
+   "twse": 1291,
+   "tpex": 972,
+   "inst_twse": 1281,
+   "inst_tpex": 879
+  },
+  "2026-04-10": {
+   "twse": 1290,
+   "tpex": 977,
+   "inst_twse": 1280,
+   "inst_tpex": 908
+  },
+  "2026-04-13": {
+   "twse": 1287,
+   "tpex": 979,
+   "inst_twse": 1274,
+   "inst_tpex": 907
+  },
+  "2026-04-14": {
+   "twse": 1291,
+   "tpex": 985,
+   "inst_twse": 1285,
+   "inst_tpex": 907
+  },
+  "2026-04-15": {
+   "twse": 1290,
+   "tpex": 982,
+   "inst_twse": 1285,
+   "inst_tpex": 904
+  },
+  "2026-04-16": {
+   "twse": 1291,
+   "tpex": 985,
+   "inst_twse": 1280,
+   "inst_tpex": 901
+  },
+  "2026-04-17": {
+   "twse": 1291,
+   "tpex": 984,
+   "inst_twse": 1284,
+   "inst_tpex": 902
+  },
+  "2026-04-20": {
+   "twse": 1289,
+   "tpex": 988,
+   "inst_twse": 1282,
+   "inst_tpex": 916
+  },
+  "2026-04-21": {
+   "twse": 1291,
+   "tpex": 988,
+   "inst_twse": 1284,
+   "inst_tpex": 906
+  },
+  "2026-04-22": {
+   "twse": 1291,
+   "tpex": 988,
+   "inst_twse": 1281,
+   "inst_tpex": 906
+  },
+  "2026-04-23": {
+   "twse": 1293,
+   "tpex": 989,
+   "inst_twse": 1283,
+   "inst_tpex": 915
+  },
+  "2026-04-24": {
+   "twse": 1292,
+   "tpex": 979,
+   "inst_twse": 1283,
+   "inst_tpex": 890
+  },
+  "2026-04-27": {
+   "twse": 1288,
+   "tpex": 985,
+   "inst_twse": 1278,
+   "inst_tpex": 916
+  },
+  "2026-04-28": {
+   "twse": 1292,
+   "tpex": 976,
+   "inst_twse": 1284,
+   "inst_tpex": 892
+  },
+  "2026-04-29": {
+   "twse": 1293,
+   "tpex": 980,
+   "inst_twse": 1286,
+   "inst_tpex": 894
+  },
+  "2026-04-30": {
+   "twse": 1295,
+   "tpex": 982,
+   "inst_twse": 1284,
+   "inst_tpex": 900
+  },
+  "2026-05-04": {
+   "twse": 1294,
+   "tpex": 990,
+   "inst_twse": 1289,
+   "inst_tpex": 916
+  },
+  "2026-05-05": {
+   "twse": 1296,
+   "tpex": 984,
+   "inst_twse": 1288,
+   "inst_tpex": 913
+  },
+  "2026-05-06": {
+   "twse": 1298,
+   "tpex": 991,
+   "inst_twse": 1291,
+   "inst_tpex": 915
+  },
+  "2026-05-07": {
+   "twse": 1297,
+   "tpex": 986,
+   "inst_twse": 1292,
+   "inst_tpex": 920
+  },
+  "2026-05-08": {
+   "twse": 1297,
+   "tpex": 986,
+   "inst_twse": 1286,
+   "inst_tpex": 918
+  },
+  "2026-05-11": {
+   "twse": 1298,
+   "tpex": 991,
+   "inst_twse": 1289,
+   "inst_tpex": 938
+  },
+  "2026-05-12": {
+   "twse": 1300,
+   "tpex": 994,
+   "inst_twse": 1291,
+   "inst_tpex": 928
+  },
+  "2026-05-13": {
+   "twse": 1297,
+   "tpex": 978,
+   "inst_twse": 1287,
+   "inst_tpex": 913
+  },
+  "2026-05-14": {
+   "twse": 1299,
+   "tpex": 990,
+   "inst_twse": 1290,
+   "inst_tpex": 927
+  },
+  "2026-05-15": {
+   "twse": 1295,
+   "tpex": 991,
+   "inst_twse": 1285,
+   "inst_tpex": 920
+  },
+  "2026-05-18": {
+   "twse": 1300,
+   "tpex": 985,
+   "inst_twse": 1289,
+   "inst_tpex": 910
+  },
+  "2026-05-19": {
+   "twse": 1296,
+   "tpex": 980,
+   "inst_twse": 1281,
+   "inst_tpex": 911
+  },
+  "2026-05-20": {
+   "twse": 1299,
+   "tpex": 979,
+   "inst_twse": 1292,
+   "inst_tpex": 915
+  },
+  "2026-05-21": {
+   "twse": 1298,
+   "tpex": 990,
+   "inst_twse": 1290,
+   "inst_tpex": 920
+  },
+  "2026-05-22": {
+   "twse": 1304,
+   "tpex": 990,
+   "inst_twse": 1292,
+   "inst_tpex": 919
+  },
+  "2026-05-25": {
+   "twse": 1301,
+   "tpex": 993,
+   "inst_twse": 1291,
+   "inst_tpex": 930
+  },
+  "2026-05-26": {
+   "twse": 1302,
+   "tpex": 988,
+   "inst_twse": 1295,
+   "inst_tpex": 922
+  },
+  "2026-05-27": {
+   "twse": 1302,
+   "tpex": 991,
+   "inst_twse": 1295,
+   "inst_tpex": 924
+  },
+  "2026-05-28": {
+   "twse": 1302,
+   "tpex": 994,
+   "inst_twse": 1290,
+   "inst_tpex": 930
+  },
+  "2026-05-29": {
+   "twse": 1302,
+   "tpex": 995,
+   "inst_twse": 1295,
+   "inst_tpex": 940
+  },
+  "2026-06-01": {
+   "twse": 1305,
+   "tpex": 992,
+   "inst_twse": 1298,
+   "inst_tpex": 938
+  },
+  "2026-06-02": {
+   "twse": 1304,
+   "tpex": 990,
+   "inst_twse": 1296,
+   "inst_tpex": 929
+  },
+  "2026-06-03": {
+   "twse": 1303,
+   "tpex": 995,
+   "inst_twse": 1296,
+   "inst_tpex": 937
+  },
+  "2026-06-04": {
+   "twse": 1300,
+   "tpex": 989,
+   "inst_twse": 1291,
+   "inst_tpex": 916
+  },
+  "2026-06-05": {
+   "twse": 1302,
+   "tpex": 991,
+   "inst_twse": 1291,
+   "inst_tpex": 923
+  },
+  "2026-06-08": {
+   "twse": 1304,
+   "tpex": 987,
+   "inst_twse": 1300,
+   "inst_tpex": 923
+  },
+  "2026-06-09": {
+   "twse": 1306,
+   "tpex": 985,
+   "inst_twse": 1298,
+   "inst_tpex": 913
+  },
+  "2026-06-10": {
+   "twse": 1306,
+   "tpex": 987,
+   "inst_twse": 1298,
+   "inst_tpex": 925
+  },
+  "2026-06-11": {
+   "twse": 1306,
+   "tpex": 989,
+   "inst_twse": 1299,
+   "inst_tpex": 910
+  },
+  "2026-06-12": {
+   "twse": 1304,
+   "tpex": 988,
+   "inst_twse": 1292,
+   "inst_tpex": 923
+  },
+  "2026-06-15": {
+   "twse": 1300,
+   "tpex": 992,
+   "inst_twse": 1296,
+   "inst_tpex": 926
+  },
+  "2026-06-16": {
+   "twse": 1309,
+   "tpex": 991,
+   "inst_twse": 1300,
+   "inst_tpex": 924
+  },
+  "2026-06-17": {
+   "twse": 1307,
+   "tpex": 988,
+   "inst_twse": 1301,
+   "inst_tpex": 914
+  },
+  "2026-06-18": {
+   "twse": 1305,
+   "tpex": 990,
+   "inst_twse": 1294,
+   "inst_tpex": 925
+  },
+  "2026-06-22": {
+   "twse": 1309,
+   "tpex": 996,
+   "inst_twse": 1298,
+   "inst_tpex": 927
+  },
+  "2026-06-23": {
+   "twse": 1310,
+   "tpex": 989,
+   "inst_twse": 1303,
+   "inst_tpex": 927
+  },
+  "2026-06-24": {
+   "twse": 1309,
+   "tpex": 987,
+   "inst_twse": 1300,
+   "inst_tpex": 911
+  },
+  "2026-06-25": {
+   "twse": 1308,
+   "tpex": 991,
+   "inst_twse": 1297,
+   "inst_tpex": 929
+  },
+  "2026-06-26": {
+   "twse": 1309,
+   "tpex": 992,
+   "inst_twse": 1302,
+   "inst_tpex": 925
+  },
+  "2026-06-29": {
+   "twse": 1307,
+   "tpex": 990,
+   "inst_twse": 1302,
+   "inst_tpex": 924
+  },
+  "2026-06-30": {
+   "twse": 1311,
+   "tpex": 991,
+   "inst_twse": 1303,
+   "inst_tpex": 919
+  },
+  "2026-07-01": {
+   "twse": 1310,
+   "tpex": 992,
+   "inst_twse": 1297,
+   "inst_tpex": 926
+  },
+  "2026-07-02": {
+   "twse": 1308,
+   "tpex": 984,
+   "inst_twse": 1301,
+   "inst_tpex": 925
+  },
+  "2026-07-03": {
+   "twse": 1307,
+   "tpex": 996,
+   "inst_twse": 1298,
+   "inst_tpex": 941
+  },
+  "2026-07-06": {
+   "twse": 1309,
+   "tpex": 997,
+   "inst_twse": 1299,
+   "inst_tpex": 934
+  },
+  "2026-07-07": {
+   "twse": 1310,
+   "tpex": 990,
+   "inst_twse": 1302,
+   "inst_tpex": 924
+  },
+  "2026-07-08": {
+   "twse": 1311,
+   "tpex": 988,
+   "inst_twse": 1304,
+   "inst_tpex": 912
+  },
+  "2026-07-09": {
+   "twse": 1313,
+   "tpex": 988,
+   "inst_twse": 1305,
+   "inst_tpex": 916
+  },
+  "2026-07-13": {
+   "twse": 1308,
+   "tpex": 992,
+   "inst_twse": 1303,
+   "inst_tpex": 918
+  },
+  "2026-07-14": {
+   "twse": 1311,
+   "tpex": 985,
+   "inst_twse": 1304,
+   "inst_tpex": 927
+  },
+  "2026-07-15": {
+   "twse": 1313,
+   "tpex": 988,
+   "inst_twse": 1306,
+   "inst_tpex": 915
+  },
+  "2026-07-16": {
+   "twse": 1312,
+   "tpex": 984,
+   "inst_twse": 1303,
+   "inst_tpex": 912
+  },
+  "2026-07-17": {
+   "twse": 1312,
+   "tpex": 990,
+   "inst_twse": 1307,
+   "inst_tpex": 922
+  },
+  "2026-07-20": {
+   "twse": 1310,
+   "tpex": 989,
+   "inst_twse": 1306,
+   "inst_tpex": 923
+  },
+  "2026-07-21": {
+   "twse": 1309,
+   "tpex": 988,
+   "inst_twse": 1298,
+   "inst_tpex": 920
+  },
+  "2026-07-22": {
+   "twse": 1316,
+   "tpex": 990,
+   "inst_twse": 1307,
+   "inst_tpex": 902
+  },
+  "2026-07-23": {
+   "twse": 1309,
+   "tpex": 981,
+   "inst_twse": 1302,
+   "inst_tpex": 896
+  },
+  "2026-07-24": {
+   "twse": 1313,
+   "tpex": 977,
+   "inst_twse": 1307,
+   "inst_tpex": 892
+  },
+  "2026-07-27": {
+   "twse": 1314,
+   "tpex": 970,
+   "inst_twse": 1309,
+   "inst_tpex": 895
+  },
+  "2026-07-28": {
+   "twse": 1313,
+   "tpex": 981,
+   "inst_twse": 1308,
+   "inst_tpex": 913
+  },
+  "2026-07-29": {
+   "twse": 1313,
+   "tpex": 991,
+   "inst_twse": 1309,
+   "inst_tpex": 934
+  },
+  "2026-07-30": {
+   "twse": 1313,
+   "tpex": 978,
+   "inst_twse": 1306,
+   "inst_tpex": 916
+  },
+  "2026-07-31": {
+   "twse": 1315,
+   "tpex": 992,
+   "inst_twse": 1308,
+   "inst_tpex": 904
+  },
+  "2026-08-03": {
+   "twse": 1317,
+   "tpex": 975,
+   "inst_twse": 1312,
+   "inst_tpex": 897
+  },
+  "2026-08-04": {
+   "twse": 1317,
+   "tpex": 976,
+   "inst_twse": 1311,
+   "inst_tpex": 886
+  },
+  "2026-08-05": {
+   "twse": 1313,
+   "tpex": 988,
+   "inst_twse": 1306,
+   "inst_tpex": 916
+  },
+  "2026-08-06": {
+   "twse": 1319,
+   "tpex": 982,
+   "inst_twse": 1313,
+   "inst_tpex": 900
+  },
+  "2026-08-07": {
+   "twse": 1314,
+   "tpex": 979,
+   "inst_twse": 1302,
+   "inst_tpex": 894
+  },
+  "2026-08-10": {
+   "twse": 1317,
+   "tpex": 991,
+   "inst_twse": 1313,
+   "inst_tpex": 918
+  },
+  "2026-08-11": {
+   "twse": 1318,
+   "tpex": 990,
+   "inst_twse": 1309,
+   "inst_tpex": 911
+  },
+  "2026-08-12": {
+   "twse": 1319,
+   "tpex": 987,
+   "inst_twse": 1312,
+   "inst_tpex": 905
+  },
+  "2026-08-13": {
+   "twse": 1320,
+   "tpex": 993,
+   "inst_twse": 1312,
+   "inst_tpex": 908
+  },
+  "2026-08-14": {
+   "twse": 1319,
+   "tpex": 985,
+   "inst_twse": 1308,
+   "inst_tpex": 901
+  },
+  "2026-08-17": {
+   "twse": 1319,
+   "tpex": 989,
+   "inst_twse": 1311,
+   "inst_tpex": 908
+  },
+  "2026-08-18": {
+   "twse": 1316,
+   "tpex": 980,
+   "inst_twse": 1306,
+   "inst_tpex": 913
+  },
+  "2026-08-19": {
+   "twse": 1317,
+   "tpex": 979,
+   "inst_twse": 1312,
+   "inst_tpex": 887
+  },
+  "2026-08-20": {
+   "twse": 1316,
+   "tpex": 984,
+   "inst_twse": 1310,
+   "inst_tpex": 907
+  },
+  "2026-08-21": {
+   "twse": 1312,
+   "tpex": 992,
+   "inst_twse": 1302,
+   "inst_tpex": 907
+  },
+  "2026-08-24": {
+   "twse": 1318,
+   "tpex": 977,
+   "inst_twse": 1307,
+   "inst_tpex": 908
+  },
+  "2026-08-25": {
+   "twse": 1317,
+   "tpex": 975,
+   "inst_twse": 1314,
+   "inst_tpex": 894
+  },
+  "2026-08-26": {
+   "twse": 1318,
+   "tpex": 990,
+   "inst_twse": 1311,
+   "inst_tpex": 896
+  },
+  "2026-08-27": {
+   "twse": 1318,
+   "tpex": 986,
+   "inst_twse": 1309,
+   "inst_tpex": 901
+  },
+  "2026-08-28": {
+   "twse": 1315,
+   "tpex": 991,
+   "inst_twse": 1303,
+   "inst_tpex": 911
+  },
+  "2026-08-31": {
+   "twse": 1317,
+   "tpex": 977,
+   "inst_twse": 1311,
+   "inst_tpex": 900
+  },
+  "2026-09-01": {
+   "twse": 1316,
+   "tpex": 984,
+   "inst_twse": 1306,
+   "inst_tpex": 898
+  },
+  "2026-09-02": {
+   "twse": 1322,
+   "inst_twse": 1316,
+   "inst_tpex": 889
+  },
+  "2026-09-03": {
+   "twse": 1314,
+   "tpex": 982,
+   "inst_twse": 1300,
+   "inst_tpex": 897
+  },
+  "2026-09-04": {
+   "twse": 1321,
+   "tpex": 980,
+   "inst_twse": 1313,
+   "inst_tpex": 886
+  },
+  "2026-09-07": {
+   "twse": 1322,
+   "tpex": 993,
+   "inst_twse": 1316,
+   "inst_tpex": 915
+  },
+  "2026-09-08": {
+   "twse": 1318,
+   "tpex": 985,
+   "inst_twse": 1317,
+   "inst_tpex": 892
+  },
+  "2026-09-09": {
+   "twse": 1324,
+   "tpex": 985,
+   "inst_twse": 1317,
+   "inst_tpex": 896
+  },
+  "2026-09-10": {
+   "twse": 1317,
+   "tpex": 978,
+   "inst_twse": 1305,
+   "inst_tpex": 888
+  },
+  "2026-09-11": {
+   "twse": 1322,
+   "tpex": 980,
+   "inst_twse": 1309,
+   "inst_tpex": 891
+  },
+  "2026-09-14": {
+   "twse": 1316,
+   "tpex": 983,
+   "inst_twse": 1310,
+   "inst_tpex": 900
+  },
+  "2026-09-15": {
+   "twse": 1318,
+   "tpex": 987,
+   "inst_twse": 1310,
+   "inst_tpex": 898
+  },
+  "2026-09-16": {
+   "twse": 1313,
+   "tpex": 992,
+   "inst_twse": 1304,
+   "inst_tpex": 884
+  },
+  "2026-09-17": {
+   "twse": 1318,
+   "tpex": 986,
+   "inst_twse": 1312,
+   "inst_tpex": 898
+  },
+  "2026-09-18": {
+   "twse": 1319,
+   "tpex": 985,
+   "inst_twse": 1314,
+   "inst_tpex": 917
+  },
+  "2026-09-21": {
+   "twse": 1321,
+   "tpex": 992,
+   "inst_twse": 1313,
+   "inst_tpex": 905
+  },
+  "2026-09-22": {
+   "twse": 1323,
+   "tpex": 989,
+   "inst_twse": 1306,
+   "inst_tpex": 905
+  },
+  "2026-09-23": {
+   "twse": 1318,
+   "tpex": 986,
+   "inst_twse": 1304,
+   "inst_tpex": 898
+  },
+  "2026-09-24": {
+   "twse": 1317,
+   "tpex": 988,
+   "inst_twse": 1305,
+   "inst_tpex": 893
+  },
+  "2026-09-29": {
+   "twse": 1322,
+   "tpex": 986,
+   "inst_twse": 1313,
+   "inst_tpex": 914
+  },
+  "2026-09-30": {
+   "twse": 1323,
+   "tpex": 995,
+   "inst_twse": 1316,
+   "inst_tpex": 910
+  },
+  "2026-10-01": {
+   "twse": 1321,
+   "tpex": 982,
+   "inst_twse": 1310,
+   "inst_tpex": 911
+  },
+  "2026-10-02": {
+   "twse": 1323,
+   "tpex": 986,
+   "inst_twse": 1313,
+   "inst_tpex": 906
+  },
+  "2026-10-05": {
+   "twse": 1325,
+   "tpex": 988,
+   "inst_twse": 1318,
+   "inst_tpex": 912
+  },
+  "2026-10-06": {
+   "twse": 1324,
+   "tpex": 982,
+   "inst_twse": 1315,
+   "inst_tpex": 900
+  },
+  "2026-10-07": {
+   "twse": 1317,
+   "tpex": 988,
+   "inst_twse": 1311,
+   "inst_tpex": 898
+  },
+  "2026-10-08": {
+   "twse": 1319,
+   "tpex": 985,
+   "inst_twse": 1305,
+   "inst_tpex": 888
+  },
+  "2026-10-12": {
+   "twse": 1322,
+   "tpex": 986,
+   "inst_twse": 1315,
+   "inst_tpex": 905
+  },
+  "2026-10-13": {
+   "twse": 1322,
+   "tpex": 985,
+   "inst_twse": 1318,
+   "inst_tpex": 891
+  },
+  "2026-10-14": {
+   "twse": 1321,
+   "tpex": 985,
+   "inst_twse": 1316,
+   "inst_tpex": 898
+  },
+  "2026-10-15": {
+   "twse": 1322,
+   "tpex": 990,
+   "inst_twse": 1317,
+   "inst_tpex": 895
+  },
+  "2026-10-16": {
+   "twse": 1322,
+   "tpex": 983,
+   "inst_twse": 1311,
+   "inst_tpex": 886
+  },
+  "2026-10-19": {
+   "twse": 1320,
+   "tpex": 988,
+   "inst_twse": 1317,
+   "inst_tpex": 886
+  },
+  "2026-10-20": {
+   "twse": 1324,
+   "tpex": 987,
+   "inst_twse": 1318,
+   "inst_tpex": 879
+  },
+  "2026-10-21": {
+   "twse": 1326,
+   "tpex": 987,
+   "inst_twse": 1318,
+   "inst_tpex": 900
+  },
+  "2026-10-22": {
+   "twse": 1319,
+   "tpex": 986,
+   "inst_twse": 1309,
+   "inst_tpex": 906
+  },
+  "2026-10-27": {
+   "twse": 1328,
+   "tpex": 989,
+   "inst_twse": 1321,
+   "inst_tpex": 890
+  },
+  "2026-10-28": {
+   "twse": 1327,
+   "tpex": 988,
+   "inst_twse": 1322,
+   "inst_tpex": 902
+  },
+  "2026-10-29": {
+   "twse": 1324,
+   "tpex": 985,
+   "inst_twse": 1317,
+   "inst_tpex": 878
+  },
+  "2026-10-30": {
+   "twse": 1330,
+   "tpex": 991,
+   "inst_twse": 1320,
+   "inst_tpex": 914
+  },
+  "2026-11-02": {
+   "twse": 1328,
+   "tpex": 977,
+   "inst_twse": 1318,
+   "inst_tpex": 881
+  },
+  "2026-11-03": {
+   "twse": 1326,
+   "tpex": 991,
+   "inst_twse": 1321,
+   "inst_tpex": 913
+  },
+  "2026-11-04": {
+   "twse": 1335,
+   "tpex": 998,
+   "inst_twse": 1325,
+   "inst_tpex": 915
+  },
+  "2026-11-05": {
+   "twse": 1333,
+   "tpex": 1000,
+   "inst_twse": 1327,
+   "inst_tpex": 907
+  },
+  "2026-11-06": {
+   "twse": 1332,
+   "tpex": 991,
+   "inst_twse": 1326,
+   "inst_tpex": 918
+  },
+  "2026-11-09": {
+   "twse": 1333,
+   "tpex": 999,
+   "inst_twse": 1325,
+   "inst_tpex": 908
+  },
+  "2026-11-10": {
+   "twse": 1331,
+   "tpex": 986,
+   "inst_twse": 1324,
+   "inst_tpex": 893
+  },
+  "2026-11-11": {
+   "twse": 1330,
+   "tpex": 989,
+   "inst_twse": 1317,
+   "inst_tpex": 902
+  },
+  "2026-11-12": {
+   "twse": 1330,
+   "tpex": 986,
+   "inst_twse": 1319,
+   "inst_tpex": 893
+  },
+  "2026-11-13": {
+   "twse": 1332,
+   "tpex": 992,
+   "inst_twse": 1324,
+   "inst_tpex": 892
+  },
+  "2026-11-16": {
+   "twse": 1331,
+   "tpex": 993,
+   "inst_twse": 1325,
+   "inst_tpex": 904
+  },
+  "2026-11-17": {
+   "twse": 1333,
+   "tpex": 981,
+   "inst_twse": 1327,
+   "inst_tpex": 898
+  },
+  "2026-11-18": {
+   "twse": 1334,
+   "tpex": 985,
+   "inst_twse": 1326,
+   "inst_tpex": 897
+  },
+  "2026-11-19": {
+   "twse": 1335,
+   "tpex": 992,
+   "inst_twse": 1328,
+   "inst_tpex": 922
+  },
+  "2026-11-20": {
+   "twse": 1335,
+   "tpex": 998,
+   "inst_twse": 1327,
+   "inst_tpex": 924
+  },
+  "2026-11-23": {
+   "twse": 1338,
+   "tpex": 989,
+   "inst_twse": 1332,
+   "inst_tpex": 918
+  },
+  "2026-11-24": {
+   "twse": 1337,
+   "tpex": 1005,
+   "inst_twse": 1321,
+   "inst_tpex": 920
+  },
+  "2026-11-25": {
+   "twse": 1336,
+   "tpex": 982,
+   "inst_twse": 1331,
+   "inst_tpex": 897
+  },
+  "2026-11-26": {
+   "twse": 1337,
+   "tpex": 998,
+   "inst_twse": 1331,
+   "inst_tpex": 891
+  },
+  "2026-11-27": {
+   "twse": 1340,
+   "tpex": 979,
+   "inst_twse": 1334,
+   "inst_tpex": 870
+  },
+  "2026-11-30": {
+   "twse": 1334,
+   "tpex": 992,
+   "inst_twse": 1326,
+   "inst_tpex": 903
+  },
+  "2026-12-01": {
+   "twse": 1337,
+   "tpex": 995,
+   "inst_twse": 1325,
+   "inst_tpex": 897
+  }
+ }
+}
