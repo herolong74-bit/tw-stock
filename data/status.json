@@ -1,18 +1,13 @@
 {
- "runAt": "2026-12-15 15:23",
+ "runAt": "2026-12-15 18:16",
  "notes": [],
  "errors": [],
  "days": {
-  "2026-12-14": {
-   "twse": 1338,
-   "tpex": 986,
-   "inst_twse": 1315,
-   "inst_tpex": 883
-  },
   "2026-12-15": {
    "twse": 1334,
    "tpex": 986,
-   "inst_tpex": 875
+   "inst_tpex": 875,
+   "inst_twse": 1303
   }
  }
 }
