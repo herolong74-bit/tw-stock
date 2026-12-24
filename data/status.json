@@ -1,15 +1,6 @@
 {
- "runAt": "2026-12-25 01:04",
+ "runAt": "2026-12-25 03:08",
  "notes": [],
- "errors": [
-  "上櫃月營收：抓取失敗：https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O"
- ],
- "days": {
-  "2026-12-24": {
-   "twse": 1339,
-   "tpex": 986,
-   "inst_twse": 1303,
-   "inst_tpex": 871
-  }
- }
+ "errors": [],
+ "days": {}
 }
